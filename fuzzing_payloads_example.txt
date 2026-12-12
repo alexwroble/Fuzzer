@@ -1,0 +1,8 @@
+' OR '1'='1
+<script>alert(1)</script>
+../../../etc/passwd
+0
+-1
+999999999999999999999
+{"nested":"test"}
+' OR '1'='1'--
