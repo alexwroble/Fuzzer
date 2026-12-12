@@ -1,0 +1,25 @@
+Hi
+
+## Description
+
+Automated fuzzer
+
+## System Requirements
+
+Python >= 3.10
+-> Given 3.10 is beyond end of life, recommend at least 3.12 :)
+
+Python "requests" library
+
+## Parameters:
+
+I. --har: location of the HAR file to be parsed for endpoint identification for fuzzer
+II. --payloads: the path to the .txt file that contains the actual values/payloads the fuzzer is to use. Each line shall represent a unique payload. The program separates payloads by stripping/separating newline characters “/n”.
+III. --allow-host: An optional parameter that restricts fuzzing to specific hostnames. Web applications hosted locally for testing should isolate allow-host to “localhost” for safety.
+IV. --delay: An optional parameter representing the delay between requests in seconds. The default value is 0.1 seconds.
+V. --timeout: An optional parameter that allows the user to set a timeout for each request in seconds. The default value is 8 seconds.
+VI. --out: An optional parameter that allows the user to provide a specific path or filename to save the output report to. The default value is “fuzz_report.json”, saving it in the directory the fuzzer is ran from.
+
+## Example usage:
+
+python3 fuzzer.py --har fuzz1.har --payloads fuzzing_payloads_example.txt --allow-host localhost --out juice_report.json
