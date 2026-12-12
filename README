@@ -7,7 +7,7 @@ Automated fuzzer
 ## System Requirements
 
 Python >= 3.10
--> Given 3.10 is beyond end of life, recommend at least 3.12 :)
+-> Given 3.10 is beyond end of life, recommend at least 3.11, although I wrote this using 3.14 :)
 
 Python "requests" library
 
